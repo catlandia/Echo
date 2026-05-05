@@ -1,0 +1,30 @@
+; Echo — first-person life sim where the village remembers.
+; Engine: Godot 4 (pivoted from Unreal per user constraint; brain library §8.2 unchanged.)
+
+config_version=5
+
+[application]
+
+config/name="Echo"
+config/description="A first-person life sim where the village remembers."
+run/main_scene="res://scenes/menu.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Sim="*res://scripts/sim.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[navigation]
+
+3d/default_cell_size=0.16
+3d/default_cell_height=0.1
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

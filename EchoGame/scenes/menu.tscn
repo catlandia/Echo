@@ -1,0 +1,71 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8echomain01"]
+
+[ext_resource type="Script" path="res://scripts/menu.gd" id="1_menu"]
+
+[sub_resource type="StyleBoxFlat" id="bg"]
+bg_color = Color(0.05, 0.06, 0.10, 1.0)
+
+[sub_resource type="LabelSettings" id="title_settings"]
+font_size = 96
+font_color = Color(1.0, 0.85, 0.55, 1.0)
+outline_size = 8
+outline_color = Color(0.0, 0.0, 0.0, 0.85)
+
+[node name="Menu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_menu")
+
+[node name="Bg" type="Panel" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("bg")
+
+[node name="Center" type="CenterContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="Center"]
+custom_minimum_size = Vector2(420, 0)
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/VBox"]
+text = "ECHO"
+horizontal_alignment = 1
+label_settings = SubResource("title_settings")
+
+[node name="Subtitle" type="Label" parent="Center/VBox"]
+text = "a small town that remembers."
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.85, 0.85, 0.78, 0.85)
+
+[node name="Spacer" type="Control" parent="Center/VBox"]
+custom_minimum_size = Vector2(0, 30)
+
+[node name="Play" type="Button" parent="Center/VBox"]
+custom_minimum_size = Vector2(320, 48)
+text = "Play (3D first-person)"
+theme_override_font_sizes/font_size = 22
+
+[node name="Play2D" type="Button" parent="Center/VBox"]
+custom_minimum_size = Vector2(320, 48)
+text = "Play (2D top-down RPG)"
+theme_override_font_sizes/font_size = 18
+
+[node name="Customize" type="Button" parent="Center/VBox"]
+custom_minimum_size = Vector2(320, 48)
+text = "Customize villagers"
+theme_override_font_sizes/font_size = 18
+
+[node name="Quit" type="Button" parent="Center/VBox"]
+custom_minimum_size = Vector2(320, 48)
+text = "Quit"
+theme_override_font_sizes/font_size = 18
+
+[node name="Hint" type="Label" parent="Center/VBox"]
+text = "enter — 3D   ·   2 — 2D   ·   c — customize   ·   esc — quit"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.85, 0.85, 0.78, 0.55)

@@ -1,0 +1,28 @@
+# Portable toolchains (w64devkit, godot.exe, etc.) — local, not committed
+.tools/
+
+# Build artifacts
+build/
+out/
+.cache/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+
+# IDE / editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Godot 4 import cache (regenerated on first editor open)
+.godot/
+EchoGame/.godot/
